@@ -1,0 +1,10 @@
+// Swift 6 language mode.
+// Apply after the target is clean (or managed) under strict concurrency checking.
+//
+// In Swift 6 language mode, strict concurrency diagnostics become errors.
+
+SWIFT_VERSION = 6
+SWIFT_STRICT_CONCURRENCY = complete
+
+// Optional: keep upcoming feature flags explicit only if you need compatibility gates.
+OTHER_SWIFT_FLAGS = $(inherited)

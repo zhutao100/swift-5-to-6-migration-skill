@@ -1,0 +1,15 @@
+// Swift 5 language mode + strict concurrency warnings-first.
+// Apply to a target (or the whole project) to surface concurrency issues as WARNINGS.
+//
+// Notes:
+// - In Swift 6 language mode, strict concurrency is effectively "complete" and errors out.
+// - Always verify effective settings via:
+//     xcodebuild -showBuildSettings | grep SWIFT_
+
+SWIFT_VERSION = 5
+SWIFT_STRICT_CONCURRENCY = complete
+
+// Optional: enable selected upcoming features early (portable).
+// Add only when you understand the source changes.
+// See: https://swift.org/blog/using-upcoming-feature-flags/
+OTHER_SWIFT_FLAGS = $(inherited)

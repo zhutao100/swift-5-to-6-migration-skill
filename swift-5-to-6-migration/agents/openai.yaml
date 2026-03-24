@@ -1,0 +1,14 @@
+# Optional Codex metadata for this skill.
+# Agents that don't support this file should ignore it.
+
+display_name: "Swift 5.x → Swift 6+ migration"
+icon: "hammer"
+tags:
+  - swift
+  - migration
+  - concurrency
+  - xcode
+  - swiftpm
+invocation:
+  # Let the agent choose implicitly when the task matches description.
+  mode: "auto"
